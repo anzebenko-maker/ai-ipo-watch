@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-03T21:39Z",
+ "as_of": "2026-12-04T11:08Z",
  "note": "Delayed quotes from free public endpoints. Not for trading.",
  "prices": {
   "CRWV": {
@@ -11,9 +11,9 @@
    "source_url": "https://finance.yahoo.com/quote/CRWV"
   },
   "0100.HK": {
-   "price": 132.6,
+   "price": 155.4,
    "currency": "HKD",
-   "price_time": "2026-12-03T08:08Z",
+   "price_time": "2026-12-04T08:08Z",
    "exchange": "HKSE",
    "source": "Yahoo Finance chart API",
    "source_url": "https://finance.yahoo.com/quote/0100.HK"
@@ -129,9 +129,9 @@
    "source_url": "https://finance.yahoo.com/quote/RVI"
   },
   "ARKVX": {
-   "price": 61.11,
+   "price": 61.37,
    "currency": "USD",
-   "price_time": "2026-12-03T13:05Z",
+   "price_time": "2026-12-04T01:00Z",
    "exchange": "Nasdaq",
    "source": "Yahoo Finance chart API",
    "source_url": "https://finance.yahoo.com/quote/ARKVX"

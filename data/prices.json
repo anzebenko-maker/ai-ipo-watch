@@ -1,59 +1,59 @@
 {
- "as_of": "2026-12-24T02:49Z",
+ "as_of": "2026-12-25T02:40Z",
  "note": "Delayed quotes from free public endpoints. Not for trading.",
  "prices": {
   "CRWV": {
-   "price": 55.74,
+   "price": 57.05,
    "currency": "USD",
-   "price_time": "2026-12-23T21:00Z",
+   "price_time": "2026-12-24T18:00Z",
    "exchange": "NasdaqGS",
    "source": "Yahoo Finance chart API",
    "source_url": "https://finance.yahoo.com/quote/CRWV"
   },
   "0100.HK": {
-   "price": 255.8,
+   "price": 258.8,
    "currency": "HKD",
-   "price_time": "2026-12-24T02:34Z",
+   "price_time": "2026-12-24T04:08Z",
    "exchange": "HKSE",
    "source": "Yahoo Finance chart API",
    "source_url": "https://finance.yahoo.com/quote/0100.HK"
   },
   "CBRS": {
-   "price": 130.3,
+   "price": 131.31,
    "currency": "USD",
-   "price_time": "2026-12-23T21:00Z",
+   "price_time": "2026-12-24T18:00Z",
    "exchange": "NasdaqGS",
    "source": "Yahoo Finance chart API",
    "source_url": "https://finance.yahoo.com/quote/CBRS"
   },
   "SPCX": {
-   "price": 154.91,
+   "price": 155.15,
    "currency": "USD",
-   "price_time": "2026-12-23T21:00Z",
+   "price_time": "2026-12-24T18:00Z",
    "exchange": "NasdaqGS",
    "source": "Yahoo Finance chart API",
    "source_url": "https://finance.yahoo.com/quote/SPCX"
   },
   "CSQR": {
-   "price": 17.25,
+   "price": 17.61,
    "currency": "USD",
-   "price_time": "2026-12-23T21:00Z",
+   "price_time": "2026-12-24T18:00Z",
    "exchange": "NYSE",
    "source": "Yahoo Finance chart API",
    "source_url": "https://finance.yahoo.com/quote/CSQR"
   },
   "STDN": {
-   "price": 7.81,
+   "price": 7.68,
    "currency": "USD",
-   "price_time": "2026-12-23T21:00Z",
+   "price_time": "2026-12-24T18:00Z",
    "exchange": "NYSE",
    "source": "Yahoo Finance chart API",
    "source_url": "https://finance.yahoo.com/quote/STDN"
   },
   "QMLS": {
-   "price": 2.29,
+   "price": 2.14,
    "currency": "USD",
-   "price_time": "2026-12-23T21:00Z",
+   "price_time": "2026-12-24T18:00Z",
    "exchange": "NasdaqGM",
    "source": "Yahoo Finance chart API",
    "source_url": "https://finance.yahoo.com/quote/QMLS",
@@ -61,9 +61,9 @@
    "first_trade_date": "2026-07-16"
   },
   "IOND": {
-   "price": 56.12,
+   "price": 58.79,
    "currency": "USD",
-   "price_time": "2026-12-23T21:00Z",
+   "price_time": "2026-12-24T18:00Z",
    "exchange": "NasdaqGS",
    "source": "Yahoo Finance chart API",
    "source_url": "https://finance.yahoo.com/quote/IOND",
@@ -71,9 +71,9 @@
    "first_trade_date": "2026-07-28"
   },
   "RZAI": {
-   "price": 0.47,
+   "price": 0.48,
    "currency": "USD",
-   "price_time": "2026-12-23T21:00Z",
+   "price_time": "2026-12-24T18:00Z",
    "exchange": "NasdaqCM",
    "source": "Yahoo Finance chart API",
    "source_url": "https://finance.yahoo.com/quote/RZAI",
@@ -81,57 +81,57 @@
    "first_trade_date": "2026-09-30"
   },
   "ACCV": {
-   "price": 14.32,
+   "price": 14.52,
    "currency": "USD",
-   "price_time": "2026-12-23T21:00Z",
+   "price_time": "2026-12-24T18:00Z",
    "exchange": "NasdaqGS",
    "source": "Yahoo Finance chart API",
    "source_url": "https://finance.yahoo.com/quote/ACCV"
   },
   "IAM": {
-   "price": 22.12,
+   "price": 21.75,
    "currency": "USD",
-   "price_time": "2026-12-23T21:00Z",
+   "price_time": "2026-12-24T18:00Z",
    "exchange": "NasdaqGS",
    "source": "Yahoo Finance chart API",
    "source_url": "https://finance.yahoo.com/quote/IAM"
   },
   "ANT": {
-   "price": 152.91,
+   "price": 157.05,
    "currency": "USD",
-   "price_time": "2026-12-23T21:00Z",
+   "price_time": "2026-12-24T18:00Z",
    "exchange": "NasdaqGS",
    "source": "Yahoo Finance chart API",
    "source_url": "https://finance.yahoo.com/quote/ANT"
   },
   "DXYZ": {
-   "price": 25.43,
+   "price": 25.25,
    "currency": "USD",
-   "price_time": "2026-12-23T21:00Z",
+   "price_time": "2026-12-24T18:01Z",
    "exchange": "NYSE",
    "source": "Yahoo Finance chart API",
    "source_url": "https://finance.yahoo.com/quote/DXYZ"
   },
   "VCX": {
-   "price": 18.11,
+   "price": 18.66,
    "currency": "USD",
-   "price_time": "2026-12-23T21:00Z",
+   "price_time": "2026-12-24T18:00Z",
    "exchange": "NYSE",
    "source": "Yahoo Finance chart API",
    "source_url": "https://finance.yahoo.com/quote/VCX"
   },
   "RVI": {
-   "price": 17.73,
+   "price": 17.35,
    "currency": "USD",
-   "price_time": "2026-12-23T21:00Z",
+   "price_time": "2026-12-24T18:00Z",
    "exchange": "NYSE",
    "source": "Yahoo Finance chart API",
    "source_url": "https://finance.yahoo.com/quote/RVI"
   },
   "ARKVX": {
-   "price": 61.98,
+   "price": 62.14,
    "currency": "USD",
-   "price_time": "2026-12-24T01:00Z",
+   "price_time": "2026-12-25T01:00Z",
    "exchange": "Nasdaq",
    "source": "Yahoo Finance chart API",
    "source_url": "https://finance.yahoo.com/quote/ARKVX"

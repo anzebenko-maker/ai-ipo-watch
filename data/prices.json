@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-27T01:44Z",
+ "as_of": "2026-12-28T02:15Z",
  "note": "Delayed quotes from free public endpoints. Not for trading.",
  "prices": {
   "CRWV": {
@@ -11,9 +11,9 @@
    "source_url": "https://finance.yahoo.com/quote/CRWV"
   },
   "0100.HK": {
-   "price": 258.8,
+   "price": 256.6,
    "currency": "HKD",
-   "price_time": "2026-12-24T04:08Z",
+   "price_time": "2026-12-28T02:00Z",
    "exchange": "HKSE",
    "source": "Yahoo Finance chart API",
    "source_url": "https://finance.yahoo.com/quote/0100.HK"
